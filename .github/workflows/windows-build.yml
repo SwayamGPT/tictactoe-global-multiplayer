@@ -31,7 +31,7 @@ jobs:
         New-Item -ItemType Directory -Force -Path ReleasePackage
         Get-ChildItem -Path build -Filter TicTacToe.exe -Recurse | Copy-Item -Destination ReleasePackage
         Copy-Item C:\SFML\SFML-2.6.2\bin\*.dll -Destination ReleasePackage
-        Copy-Item arial.ttf -Destination ReleasePackage
+        Copy-Item LiberationSans-Regular.ttf, LiberationSans-LICENSE.txt -Destination ReleasePackage
 
     - name: Upload Windows Game Package
       uses: actions/upload-artifact@v4

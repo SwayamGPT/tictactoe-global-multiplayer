@@ -201,8 +201,8 @@ public:
     Clock clock;
 
     Game() {
-        if (!font.loadFromFile("arial.ttf"))
-            if (!font.loadFromFile("../Resources/arial.ttf"))
+        if (!font.loadFromFile("LiberationSans-Regular.ttf"))
+            if (!font.loadFromFile("../Resources/LiberationSans-Regular.ttf"))
                 font.loadFromFile("/System/Library/Fonts/Supplemental/Arial.ttf");
 
         float startY = 150;
